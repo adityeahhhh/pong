@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #111; color: #eee; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; }
+.container { text-align:center; }
+canvas { background: #000; display:block; margin: 12px auto; border: 2px solid #333; }
+h1 { margin:0 0 8px 0; font-weight:400; }
+.info { color:#bbb; font-size:14px; }
+.score { font-size:28px; margin:10px 0; }
+.overlay { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#fff; background: rgba(0,0,0,0.6); padding:12px 18px; border-radius:8px; }

@@ -236,10 +236,14 @@ function handlePowerupPickup() {
     }
     if (hitByBall) {
       if (!lastHit) { powerups.splice(i, 1); continue; }
-        const target = lastHit === 'left' ? left : right;
-        powerupAwardCounts[lastHit] += 1;
-        updateCountsUI();
-        applyPowerupToPlayer(p.type, target);
+      const target = lastHit === 'left' ? left : right;
+      // debug log: which paddle overlapped and who is awarded
+      const leftOverlap = rectCircleCollide(left.x, left.y, PADDLE_WIDTH, left.height, p.x, p.y, p.r);
+      const rightOverlap = rectCircleCollide(right.x, right.y, PADDLE_WIDTH, right.height, p.x, p.y, p.r);
+      console.log(`Powerup hit by ball at (${p.x.toFixed(1)},${p.y.toFixed(1)}). Overlap left:${leftOverlap} right:${rightOverlap}. lastHit:${lastHit}. awarding to:${lastHit}`);
+      powerupAwardCounts[lastHit] += 1;
+      updateCountsUI();
+      applyPowerupToPlayer(p.type, target);
       powerups.splice(i, 1);
       continue;
     }

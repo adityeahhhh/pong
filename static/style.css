@@ -6,3 +6,11 @@ h1 { margin:0 0 8px 0; font-weight:400; }
 .info { color:#bbb; font-size:14px; }
 .score { font-size:28px; margin:10px 0; }
 .overlay { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#fff; background: rgba(0,0,0,0.6); padding:12px 18px; border-radius:8px; }
+
+.legend { display:flex; gap:12px; justify-content:center; margin-top:8px; color:#ddd; font-size:14px; }
+.legend-item { display:flex; align-items:center; gap:8px; }
+.legend-swatch { width:20px; height:20px; display:inline-block; border:2px solid #222; }
+.legend-swatch.length { background:green; }
+.legend-swatch.extra { background:orange; }
+.legend-swatch.accel { background:purple; }
+.legend-swatch.swap { background:cyan; }
